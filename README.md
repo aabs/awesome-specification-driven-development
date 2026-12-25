@@ -68,7 +68,7 @@ Specification Driven Development emphasizes creating clear, executable specifica
 
 ### Specification-Driven Agent Development
 
-- **[DafnckMachine - AGF 2.0](https://github.com/DafnckStudio/DafnckMachine---AGF-2.0)** - Agentic Coding Framework powered by Pheromind – a revolutionary system designed to orchestrate fully autonomous, specification-driven software development. ![GitHub stars](https://img.shields.io/github/stars/DafnckStudio/DafnckMachine---AGF-2.0)
+- **[AKILI-SPECS](https://github.com/JuankCadavid/akili-specs)** - MIT-licensed spec-driven development CLI and skill set for Claude Code, Cursor, Codex, OpenCode, Antigravity and Grok. It keeps project context, specs, tests and validation in repository files. Also on [npm](https://www.npmjs.com/package/akili-specs). ![GitHub stars](https://img.shields.io/github/stars/JuankCadavid/akili-specs) - **[DafnckMachine - AGF 2.0](https://github.com/DafnckStudio/DafnckMachine---AGF-2.0)** - Agentic Coding Framework powered by Pheromind – a revolutionary system designed to orchestrate fully autonomous, specification-driven software development. ![GitHub stars](https://img.shields.io/github/stars/DafnckStudio/DafnckMachine---AGF-2.0)
 
 ## MCP Servers
 
