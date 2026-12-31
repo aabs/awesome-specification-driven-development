@@ -69,6 +69,8 @@ Specification Driven Development emphasizes creating clear, executable specifica
 ### Specification-Driven Agent Development
 
 - **[DafnckMachine - AGF 2.0](https://github.com/DafnckStudio/DafnckMachine---AGF-2.0)** - Agentic Coding Framework powered by Pheromind – a revolutionary system designed to orchestrate fully autonomous, specification-driven software development. ![GitHub stars](https://img.shields.io/github/stars/DafnckStudio/DafnckMachine---AGF-2.0)
+- **[Lean Spec Kit](https://github.com/marianif/lean-spec-kit)** - Lean spec-driven development skill for coding agents: one-fact-one-file truth docs, one active vertical spec, fold-back before closing and a zero-dependency audit. Installs with `npx skills add marianif/lean-spec-kit`. ![GitHub stars](https://img.shields.io/github/stars/marianif/lean-spec-kit)
+
 
 ## MCP Servers
 
